@@ -605,13 +605,61 @@ document.addEventListener('DOMContentLoaded', () => {
   // ==========================================
   const newsArticlesData = {
     'news-1': {
-      badge: 'LIPUTAN KHAS',
-      headline: 'Pelancaran NewsCamp 7.0 Membawa Laporan Penyelesaian Media Baharu',
-      meta: 'SHAH ALAM | 28 OKTOBER 2026',
-      lead: 'Penganjuran e-Colloquium kali ke-54 memperkasakan etika kewartawanan mahasiswa menerusi fokus Laporan Penyelesaian (Solutions Journalism).',
+      badge: 'E-COLLOQUIUM COVERAGE',
+      headline: 'Kewartawanan Foto Alat Utama Sampaikan Mesej Berimpak',
+      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Farhan Ramlan',
+      lead: 'Kewartawanan foto bukan sekadar melengkapi berita, sebaliknya berperanan sebagai alat utama untuk menyampaikan mesej dengan lebih berimpak kepada pembaca.',
       body: `
-        <p style="line-height: 1.8; color: #334155; margin-top: 1rem;">
-          Kandungan penuh artikel berita akan dipaparkan di sini apabila laporan rasmi diterbitkan oleh sidang redaksi.
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Perkara itu ditegaskan pengamal media berpengalaman, Aizuddin Saad ketika sesi e-Kolokium Kewartawanan ke-54 anjuran pelajar tahun akhir program Kewartawanan, Fakulti Komunikasi dan Pengajian Media, Universiti Teknologi MARA (UiTM) Shah Alam.
+        </p>
+
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/FR_COLLOQUIUM_1.jpg" 
+               alt="Barisan penggerak program bersama moderator" 
+               style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" 
+               onerror="this.onerror=function(){ this.onerror=function(){ this.src='assets/dummy_photo.jpg'; }; this.src='assets/FR_COLLOQUIUM_1.jpeg'; }; this.src='assets/FR_COLLOQUIUM_1.png';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Barisan penggerak program bersama moderator (hadapan kiri) selepas menjayakan siaran langsung e-Kolokium Kewartawanan Ke-54 - FOTO NEWSCAMP 7.0
+          </figcaption>
+        </figure>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Program turut menampilkan Pengurus Latihan dan Kurikulum Solutions Journalism Network, Kyuwon Lee dari Korea Selatan serta wartawan foto veteran, Shamshahrin Shamsudin.
+        </p>
+
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “Dalam kewartawanan foto, daya tarikan visual sahaja tidak mencukupi kerana sebuah gambar perlu merakam isu penting,” jelas Aizuddin.
+        </blockquote>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Menurut beliau lagi, penggabungan kewartawanan penyelesaian dan foto amat penting bagi mengalihkan fokus pembaca daripada sekadar memberi perhatian kepada isu semata-mata, kepada langkah penyelesaian yang proaktif.
+        </p>
+
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/FR_COLLOQUIUM_2.jpg" 
+               alt="Foto tangkapan Aizuddin Saad" 
+               style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" 
+               onerror="this.onerror=function(){ this.onerror=function(){ this.src='assets/dummy_photo.jpg'; }; this.src='assets/FR_COLLOQUIUM_2.jpeg'; }; this.src='assets/FR_COLLOQUIUM_2.png';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Foto tangkapan Aizuddin menggambarkan ketabahan sekumpulan pelumba basikal yang berganding bahu menyelamatkan khemah, menzahirkan nilai daya tahan komuniti berbanding sekadar memaparkan kesusahan - FOTO AIZUDDIN SAAD
+          </figcaption>
+        </figure>
+
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “Susun atur visual dan naratif penceritaan perlu disulami dengan elemen kemanusiaan yang mampu menyentuh jiwa, kerana sekeping gambar berupaya memberi kesan yang mendalam,” ujarnya.
+        </blockquote>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Aizuddin turut mengingatkan bakal wartawan agar sentiasa mematuhi etika kewartawanan dan mengutamakan proses semakan fakta demi mengekalkan integriti dalam profesion itu.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Mengetengahkan tema “Enough Bad News? Rethinking Journalism Through Solutions and Visual Storytelling”, e-Kolokium Kewartawanan Ke-54 meraih lebih daripada 4,000 tontonan secara langsung di YouTube pada 3 November lalu.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Kolokium secara dalam talian yang diadakan setiap semester itu bertujuan mendedahkan pendekatan pelaporan yang lebih seimbang menerusi gabungan penceritaan kewartawanan penyelesaian dan impak kewartawanan foto.
         </p>
       `
     },
@@ -619,64 +667,54 @@ document.addEventListener('DOMContentLoaded', () => {
       badge: 'E-COLLOQUIUM COVERAGE',
       headline: 'Bridging the Helplessness Gap Through Evidence-Based Solutions Journalism',
       meta: 'SHAH ALAM | 03 NOVEMBER 2026 • By Syahira Afzanizam',
-      lead: 'The biannual Journalism e-Colloquium organised by final-year Journalism students returned for its 54th edition, discussing solutions journalism and how photojournalism contributes to shaping the future of journalism.',
+      lead: "Journalism should go beyond highlighting failures and report rigorously on how problems are tackled and resolved, said Solutions Journalism Network's (SJN) Training and Curriculum Manager, Kyuwon Lee.",
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          The virtual event was held via Google Meet and the official Journalism Colloquium YouTube channel, running live for three hours and drawing over 3,700 views.
-        </p>
-        
-        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          With the theme <strong>"Enough Bad News? Rethinking Journalism Through Solutions and Visual Storytelling"</strong>, the 54th Journalism e-Colloquium addressed topics ranging from the importance of solutions journalism to the impact of photos and multimedia in storytelling.
+          He was speaking at the 54th Journalism e-Colloquium, organised by final-year Journalism students from the Faculty of Communication and Media Studies (FCMS), University Teknologi MARA (UiTM) Shah Alam.
         </p>
 
         <figure style="margin: 2rem 0; text-align: center;">
-          <img src="assets/eq_news1.jpg" alt="54th Journalism e-Colloquium Group Photo" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/SA_ECOLLOQUIUM_01.jpg" 
+               alt="54th Journalism e-Colloquium Group Photo" 
+               style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" 
+               onerror="this.src='assets/dummy_photo.jpg';">
           <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
-            The organising committee, advisor and moderator pose for a group photo after the 54th Journalism e-Colloquium at UiTM Shah Alam on 3 November 2026.
+            Advisor Azlinawati Ngainon (centre) and moderator Amira Afrina (third from the right), and the final-year Journalism students following the successful completion of the 54th Journalism e-Colloquium.
           </figcaption>
         </figure>
         
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          Featured panelists included experienced photojournalists Aizuddin Saad and Shamsharin Shamsudin, alongside Kyuwon Lee, Training and Curriculum Manager at the Solutions Journalism Network.
-        </p>
-
-        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          The session was moderated by financial journalist and UiTM alumna Nur Amira Afrina.
-        </p>
-
-        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          Opening the first session, Kyuwon Lee shared how journalism can no longer stop at highlighting failure; instead, it must apply investigative rigor to response and recovery.
+          He defined solutions journalism as rigorous, evidence-based reporting on responses to social problems.
         </p>
 
         <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
-          "Solutions journalism is, in a way, a social anatomy of what went well, what worked better, who made it better, and how," Lee explained.
+          "Solutions journalism is, in a way, a social anatomy of what went well, what worked better, who made it better, and how," he explained.
         </blockquote>
 
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          He defined solutions journalism as rigorous, evidence-based reporting on responses to social problems, noting that it helps bridge the gap left by problem-heavy news which often leaves audiences feeling powerless and disengaged.
+          He said this approach helps close the gap left by problem-heavy news, which often leaves audiences feeling powerless and disengaged. He advised future journalists to focus on concrete, localised responses rather than broad, abstract topics.
         </p>
 
         <figure style="margin: 2rem 0; text-align: center;">
-          <img src="assets/eq_news2.png" alt="Kyuwon Lee Session" style="width: 100%; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/SA_ECOLLOQUIUM_02.png" 
+               alt="Kyuwon Lee Online Presentation" 
+               style="width: 100%; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" 
+               onerror="this.src='assets/dummy_photo.jpg';">
           <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
-            Solutions Journalism Network’s Training and Curriculum Manager, Kyuwon Lee, discussing shifting media focus from problems to responses.
+            Solutions Journalism Network's Training and Curriculum Manager, Kyuwon Lee, delivers an online presentation on solutions journalism and shifting the media focus from problems to responses.
           </figcaption>
         </figure>
 
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          "People feel helpless, voiceless reading the news. Solutions journalism is also able to fill this gap between the current tendency of news coverage and what people feel like they are missing from it," he said.
+        </blockquote>
+
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          In his officiating speech, Faculty of Communication and Media Studies (FCMS) Dean Professor Dr. Abd. Rasid Abd. Rahman expressed that solutions journalism is increasingly vital following constant exposure to negative news. 
+          To avoid turning a solutions story into public relations, he said reporters must examine how a response works, back it with evidence, share transferable insights, and acknowledge its limitations.
         </p>
 
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          <em>"It investigates, responds to social challenges, examines what works, what does not, and what lessons can be learned,"</em> he stated.
-        </p>
-
-        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          Project Director Nur Iman Jasmyn Mohd Zamri emphasized that combining solution-focused reporting with visual storytelling creates a powerful platform for public understanding, institutional accountability, and meaningful social change.
-        </p>
-
-        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
-          Spearheaded by final-year Journalism students from FCMS, UiTM Shah Alam, the virtual event served as a capstone initiative, offering students a platform to put editorial strategy, project management, and media networking into action while tackling evolving challenges in contemporary journalism.
+          The three-hour virtual event, themed "Enough Bad News? Rethinking Journalism Through Solutions and Visual Storytelling", drew more than 4,000 views. It was held via Google Meet and the official Journalism Colloquium platform.
         </p>
       `
     }
