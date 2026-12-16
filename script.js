@@ -433,7 +433,6 @@ document.addEventListener('DOMContentLoaded', () => {
           const num = String(n).padStart(2, '0');
           return `assets/NEWSCAMP_${num}.jpg`;
         }),
-      }),
       newsLink: "tab-news"
     }
   };
@@ -1029,31 +1028,31 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   };
 
-});
-
-// ==========================================
-// 9. GLOBAL NEWS+ FILTER FUNCTION
-// ==========================================
-window.filterNewsPlus = function(category, btnElement) {
-  // Update active subtab button style specifically inside News+
-  const subtabs = document.querySelectorAll('#tab-newsplus .subtabs-bar .subtab-btn');
-  subtabs.forEach(btn => btn.classList.remove('active'));
-  if (btnElement) {
-    btnElement.classList.add('active');
-  }
-
-  // Target all article cards inside the News+ section
-  const cards = document.querySelectorAll('#tab-newsplus .article-card');
-
-  cards.forEach(card => {
-    const cardCat = card.getAttribute('data-category');
-    
-    if (category === 'all' || cardCat === category) {
-      card.style.display = 'flex';
-      card.style.opacity = '1';
-    } else {
-      card.style.display = 'none';
-      card.style.opacity = '0';
+  // ==========================================
+  // 9. GLOBAL NEWS+ FILTER FUNCTION
+  // ==========================================
+  window.filterNewsPlus = function(category, btnElement) {
+    // Update active subtab button style specifically inside News+
+    const subtabs = document.querySelectorAll('#tab-newsplus .subtabs-bar .subtab-btn');
+    subtabs.forEach(btn => btn.classList.remove('active'));
+    if (btnElement) {
+      btnElement.classList.add('active');
     }
-  });
-};
+
+    // Target all article cards inside the News+ section
+    const cards = document.querySelectorAll('#tab-newsplus .article-card');
+
+    cards.forEach(card => {
+      const cardCat = card.getAttribute('data-category');
+      
+      if (category === 'all' || cardCat === category) {
+        card.style.display = 'flex';
+        card.style.opacity = '1';
+      } else {
+        card.style.display = 'none';
+        card.style.opacity = '0';
+      }
+    });
+  };
+
+});
