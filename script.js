@@ -427,9 +427,12 @@ document.addEventListener('DOMContentLoaded', () => {
           image: "assets/SETH AKMAL.png"
         }
       ],
-      gallery: Array.from({ length: 25 }, (_, i) => {
-        const num = String(i + 1).padStart(2, '0');
-        return `assets/NEWSCAMP_${num}.jpg`;
+      gallery: Array.from({ length: 25 }, (_, i) => i + 1)
+        .filter(n => n !== 11)
+        .map(n => {
+          const num = String(n).padStart(2, '0');
+          return `assets/NEWSCAMP_${num}.jpg`;
+        }),
       }),
       newsLink: "tab-news"
     }
