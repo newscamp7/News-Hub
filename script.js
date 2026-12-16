@@ -607,7 +607,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'news-1': {
       badge: 'E-COLLOQUIUM COVERAGE',
       headline: 'Kewartawanan Foto Alat Utama Sampaikan Mesej Berimpak',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Farhan Ramlan',
+      meta: 'Oleh Farhan Ramlan',
       lead: 'Kewartawanan foto bukan sekadar melengkapi berita, sebaliknya berperanan sebagai alat utama untuk menyampaikan mesej dengan lebih berimpak kepada pembaca.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
@@ -666,7 +666,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'news-2': {
       badge: 'E-COLLOQUIUM COVERAGE',
       headline: 'Bridging the Helplessness Gap Through Evidence-Based Solutions Journalism',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • By Syahira Afzanizam',
+      meta: 'By Syahira Afzanizam',
       lead: "Journalism should go beyond highlighting failures and report rigorously on how problems are tackled and resolved, said Solutions Journalism Network's (SJN) Training and Curriculum Manager, Kyuwon Lee.",
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
@@ -759,7 +759,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'newsplus-1': {
       badge: 'LAPORAN PELAPOR • SESI KEDUA',
       headline: 'Penceritaan Visual, Ketepatan Detik dan Ketahanan Mental dalam Kewartawanan Foto',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      meta: 'Oleh Ammar Afif',
       lead: 'Sesi kedua e-Kolokium Kewartawanan ke-54 anjuran pelajar tahun akhir Sarjana Muda Komunikasi Massa (Kepujian) Kewartawanan, Fakulti Komunikasi dan Pengajian Media, Universiti Teknologi MARA (UiTM) Shah Alam yang berlangsung pada 3 November 2026 memberi tumpuan kepada peranan kritikal penceritaan visual dalam landskap media moden.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
@@ -872,7 +872,7 @@ document.addEventListener('DOMContentLoaded', () => {
     'newsplus-2': {
       badge: 'LAPORAN KESELURUHAN',
       headline: 'Merangkul Solusi, Etika dan Kemanusiaan dalam Kewartawanan Moden',
-      meta: 'SHAH ALAM | 03 NOVEMBER 2026 • Oleh Ammar Afif',
+      meta: 'Oleh Ammar Afif',
       lead: 'e-Kolokium Kewartawanan ke-54 yang berlangsung pada 3 November 2026 melalui siaran langsung YouTube telah melabuhkan tirainya dengan penuh bermakna. Program anjuran pelajar tahun akhir kewartawanan Universiti Teknologi MARA (UiTM) Shah Alam ini menghimpunkan tiga tokoh pengamal media berpengalaman dari dalam dan luar negara.',
       body: `
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
