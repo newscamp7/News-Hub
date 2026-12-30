@@ -1138,7 +1138,597 @@ document.addEventListener('DOMContentLoaded', () => {
           <li><strong>Preserve the relevance of still photography:</strong> Still images remain valuable tools to document historical moments and build an emotional connection with the audience.</li>
         </ul>
       `
-    }
+    },
+    'newsplus-mm-1': {
+      badge: 'MEDIA MONITORING',
+      headline: 'Press Safety, Editorial Independence, and International Media Survival',
+      meta: 'By Qurratu Shahril',
+      lead: 'The global journalism industry continues to face challenges involving journalist safety, financial pressure, declining public trust and technological changes. Journalists remain exposed to violence, arrests, surveillance and legal threats, particularly in conflict areas and public demonstrations. Meanwhile, financial difficulties and changing audience habits have pushed media organisations to reduce staff and move towards digital platforms. The growing influence of social media algorithms and artificial intelligence (AI) has also raised concerns about the use of journalistic content and the future of newsrooms.\n\nDespite these challenges, the journalism industry needs to improve journalist safety, use technology responsibly and adapt to changes to ensure its future. Independent journalism also remains important in exposing wrongdoing and making sure those in power are held responsible.',
+      body: `
+        <div class="mm-editorial-head">
+          <div class="mm-editorial-kicker">Media Monitoring</div>
+          <h2 class="mm-editorial-title">Press Safety, Editorial Independence, and International Media Survival</h2>
+          <div class="mm-editorial-meta">
+            <span>By Qurratu Shahril</span>
+            <span>17 Entries &middot; August – December 2026</span>
+          </div>
+        </div>
+
+        <div class="mm-editorial-list">
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_01.png" alt="CPJ Announced International Press Freedom Award Recipients" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">01</span>
+              <h3 class="mm-entry-title">CPJ Announced International Press Freedom Award Recipients</h3>
+              <p class="mm-entry-desc">CPJ announced that journalists from Colombia, Eritrea, El Salvador, Hungary, Lebanon and Myanmar would receive recognition for their commitment to independent journalism despite significant professional and personal risks.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">CPJ &middot; 5 August 2026</span>
+                <a href="https://cpj.org/awards/cpjs-2026-international-press-freedom-awards/" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_02.png" alt="Israeli Attack Kills Lebanese Journalist" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">02</span>
+              <h3 class="mm-entry-title">Israeli Attack Kills Lebanese Journalist, Sparks Calls for War Crimes Investigation</h3>
+              <p class="mm-entry-desc">Three human rights organisations have called for a war crimes investigation into an Israeli attack that killed Lebanese journalist Amal Khalil and injured photojournalist Zeinab Faraj in southern Lebanon on 22 April 2026. Rescue operations were delayed for several hours as emergency teams awaited permission from the Israeli military and Khalil’s body was eventually recovered at around 11 p.m.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">The Guardian &middot; 6 August 2026</span>
+                <a href="https://www.theguardian.com/world/2026/aug/06/israeli-strike-that-killed-journalist-in-lebanon-was-war-say-rights-groups" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_03.png" alt="BBC to Remove Sports Bulletins" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">03</span>
+              <h3 class="mm-entry-title">BBC to Remove Sports Bulletins and Cut Senior Journalism Positions</h3>
+              <p class="mm-entry-desc">The BBC announced plans to discontinue sports bulletins on its television news channel and reduce senior journalism positions as part of wider efforts to achieve £500 million in savings.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">The Guardian &middot; 23 September 2026</span>
+                <a href="https://www.theguardian.com/media/2026/sep/23/bbc-to-axe-sports-bulletins-on-its-news-channel" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_04.webp" alt="Media Must Remain Relevant to Serve Society" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">04</span>
+              <h3 class="mm-entry-title">Media Must Remain Relevant to Serve Society – World News Day Organisers</h3>
+              <p class="mm-entry-desc">World News Day organisers have urged media organisations to work together and strengthen trusted journalism amid declining public confidence in news and the growing use of social media and artificial intelligence (AI) as sources of information.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">BBC &middot; 27 September 2026</span>
+                <a href="https://www.bbc.com/news/articles/cmwyz9q3l6pno" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_05.png" alt="US Journalist Claims He Was Used as a Political Hostage" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">05</span>
+              <h3 class="mm-entry-title">US Journalist Claims He Was Used as a Political Hostage by Russia</h3>
+              <p class="mm-entry-desc">American journalist Evan Gershkovich revealed that his 2023 detention by Russia’s Federal Security Service (FSB) was a trap intended to use him as a political hostage in a prisoner exchange, before he was released in August 2024 after spending 16 months in prison.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">BBC &middot; 29 September 2026</span>
+                <a href="https://www.bbc.com/news/articles/ck9qr8jy8ynyo" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_06.webp" alt="Japanese Journalist Detained in Russia" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">06</span>
+              <h3 class="mm-entry-title">Japanese Journalist Detained in Russia</h3>
+              <p class="mm-entry-desc">Japanese journalist Yuki Imai, who worked for the Hokkaido Shimbun newspaper, was detained on suspicion of espionage on Shakhalin Island, highlighting the risks faced by foreign correspondents.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">Al Jazeera &middot; 13 October 2026</span>
+                <a href="https://www.aljazeera.com/news/2026/10/13/russia-arrests-japanese-reporter-for-alleged" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_07.webp" alt="Al Jazeera Investigation Reveals Evidence of Israeli Settlers Attacking American Journalist" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">07</span>
+              <h3 class="mm-entry-title">Al Jazeera Investigation Reveals Evidence of Israeli Settlers Attacking American Journalist</h3>
+              <p class="mm-entry-desc">Al Jazeera has revealed video evidence showing Israeli settlers attacking American journalist Heidi Levine and Palestinian farmers during the olive harvest season in the West Bank, while Israeli soldiers were accused of failing to stop the attack.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">Al Jazeera &middot; 19 October 2026</span>
+                <a href="https://www.aljazeera.com/features/2026/10/19/al-jazeera-investigation-challenges-israeli-account-of-heidi-levine-attack" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_08.jpg" alt="BBC Announces Next Phase of Savings" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">08</span>
+              <h3 class="mm-entry-title">BBC Announces Next Phase of Savings Including The Closure of Linear Broadcast Services</h3>
+              <p class="mm-entry-desc">The BBC has announced that BBC Three, BBC Scotland and BBC Radio 4 Extra will cease their traditional linear broadcasting services in Spring 2027 as part of a cost-cutting programme aimed at saving £500 million by 2028, with their content remaining available through digital platforms such as BBC iPlayer, BBC Sounds and YouTube. BBC Director-General Matt Brittin acknowledged that the changes involve “tough choices” as the organisation responds to financial pressures and adapts to changing audience habits.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">BBC &middot; 20 October 2026</span>
+                <a href="https://www.bbc.co.uk/mediacentre/2026/bbc-announces-next-phase-of-savings-linear-broadcast-services" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_09.webp" alt="Armed Conflicts Drive Increase in Journalist Deaths" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">09</span>
+              <h3 class="mm-entry-title">Armed Conflicts Drive Increase in Journalist Deaths</h3>
+              <p class="mm-entry-desc">UNESCO reported that 189 journalists were killed during 2024 and 2025, representing a 20 per cent increase compared with the previous two-year period. Armed conflicts were identified as a major contributing factor.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">UNESCO &middot; 15 November 2026</span>
+                <a href="https://www.unesco.org/en/articles/armed-conflict-drives-rise-journalist-killings-unesco-mobilizes-action-against-impunity" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_10.webp" alt="Newsrooms Must Keep Control Over Algorithms" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">10</span>
+              <h3 class="mm-entry-title">Newsrooms Must Keep Control Over Algorithms, Minister Says</h3>
+              <p class="mm-entry-desc">Indonesia’s Minister of Communication and Digital Affairs Meutya Hafid urged newsrooms to maintain editorial control over news selection as digital platform algorithms increasingly influence information consumption, stressing the importance of journalistic ethics, public interest and human judgement in protecting quality journalism.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">ANTARA &middot; 14 November 2026</span>
+                <a href="https://en.antaranews.com/news/442619/newsrooms-must-keep-control-over-algorithms-minister-says?utm_source=antaranews&utm_medium=mobile&utm_campaign=latest_category" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_11.webp" alt="International Press Freedom Awards Recognise Courage in Journalism" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">11</span>
+              <h3 class="mm-entry-title">International Press Freedom Awards Recognise Courage in Journalism</h3>
+              <p class="mm-entry-desc">CPJ scheduled its 36th annual International Press Freedom Awards in New York to recognise journalists from six countries for their commitment to reporting under challenging circumstances.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">CPJ &middot; 20 November 2026</span>
+                <a href="https://cpj.org/2026/11/cpjs-2026-international-press-freedom-awards-commemorates-journalists-who-endured-targeting-imprisonment-exile-and-surveillance-for-their-reporting/" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_12.webp" alt="BBC Appeals Against Decision to Allow Trump Lawsuit" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">12</span>
+              <h3 class="mm-entry-title">BBC Appeals Against Decision to Allow Trump’s $10 billion Lawsuit to Go Ahead</h3>
+              <p class="mm-entry-desc">The BBC has filed an urgent appeal against a Florida court’s decision to allow US President Donald Trump’s US$10 billion defamation lawsuit to proceed, arguing that the court lacks jurisdiction as the <em>Panorama</em> documentary aired exclusively in the UK. Trump alleges that the BBC misleadingly edited his January 2021 speech to suggest he encouraged violence ahead of the US Capitol riot. The trial is scheduled for May 2027.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">BBC &middot; 25 November 2026</span>
+                <a href="https://www.bbc.com/news/articles/cwdd1zn9npdpo" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_13.webp" alt="Local Journalism Essential in Exposing Injustices" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">13</span>
+              <h3 class="mm-entry-title">Local Journalism Essential in Exposing Injustices and Strengthening Democracy</h3>
+              <p class="mm-entry-desc">The Connecticut Mirror’s award-winning investigation into unfair vehicle towing practices prompted changes to state laws, underscoring the importance of local journalism in holding authorities accountable and the need for sustainable funding to support public-interest reporting.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">The New York Times &middot; 5 December 2026</span>
+                <a href="https://www.nytimes.com/2026/12/05/opinion/communities-fund-local-journalism-ajp.html" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_14.png" alt="IFJ Records 24 Work-Related Journalist Deaths" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">14</span>
+              <h3 class="mm-entry-title">IFJ Records 24 Work-Related Journalist and Media Worker Deaths</h3>
+              <p class="mm-entry-desc">The International Federation of Journalists (IFJ) recorded 24 journalists and media workers killed in connection with their work across 10 countries since January 2026, including three women.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">IFJ &middot; 7 December 2026</span>
+                <a href="https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_15.webp" alt="Indonesia Warns AI Companies" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">15</span>
+              <h3 class="mm-entry-title">Indonesia Warns AI Companies Over Unfair Use of Journalistic Content</h3>
+              <p class="mm-entry-desc">Indonesia’s Communications and Digital Affairs Minister Meutya Hafid has urged stronger protection for journalistic content against AI companies using news materials without permission or fair compensation, stressing the need for regulations and cross-sector collaboration to ensure responsible AI development.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">ANTARA &middot; 8 December 2026</span>
+                <a href="https://en.antaranews.com/news/448231/indonesia-warns-ai-companies-over-unfair-use-of-journalistic-content" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_16.webp" alt="CPJ Announces Annual Global Census" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">16</span>
+              <h3 class="mm-entry-title">CPJ Announces Annual Global Census of Imprisoned Journalists</h3>
+              <p class="mm-entry-desc">CPJ announced that its annual global prison census would be released on 16 December, documenting journalists imprisoned in connection with their professional work as of 1 December 2026.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">CPJ &middot; 8 December 2026</span>
+                <a href="https://cpj.org/2026/12/cpj-to-release-2026-census-of-imprisoned-journalists/" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="mm-entry">
+            <div class="mm-entry-img-wrap">
+              <img src="assets/QS_MEDIA MONITORING_17.webp" alt="Deadly Attacks on Journalists Fall Worldwide" onerror="this.src='assets/dummy_photo.jpg';">
+            </div>
+            <div class="mm-entry-body">
+              <span class="mm-entry-index">17</span>
+              <h3 class="mm-entry-title">Deadly Attacks on Journalists Fall Worldwide Although Protest-related Violence Surges in France</h3>
+              <p class="mm-entry-desc">Reporters Without Borders (RSF) reported that 35 journalists were killed worldwide in 2026, the lowest figure in 20 years, but warned that journalists continued to face threats, violence, arrests and restrictions while covering demonstrations.</p>
+              <div class="mm-entry-footer">
+                <span class="mm-entry-date">The Straits Times &middot; 9 December 2026</span>
+                <a href="https://www.straitstimes.com/world/europe/deadly-attacks-on-journalists-fall-worldwide-although-protest-related-violence-surges-in-france?ref=inline-article" target="_blank" rel="noopener noreferrer" class="mm-entry-link">Read original &rarr;</a>
+              </div>
+            </div>
+          </article>
+      `
+    },
+    'newsplus-mm-2': {
+  badge: 'MEDIA MONITORING',
+  headline: 'Landskap Media dan Kewartawanan 2026: Cabaran Transformasi, Tadbir Urus dan Masa Depan Industri',
+  meta: 'By Haziq Khairul',
+  lead: 'Kelangsungan industri media dan kewartawanan Malaysia bergantung pada keseimbangan antara pengukuhan etika, kawal selia kendiri, dan keselamatan digital dalam mendepani tekanan kewangan, perkembangan kecerdasan buatan (AI), serta perubahan audiens. Cabaran ini menuntut organisasi media untuk terus menyesuaikan model perniagaan dan memperketat perlindungan terhadap petugas media.\n\nWalaupun tekanan industri kekal ketara, masa depan ekosistem ini tetap berdaya tahan menerusi kecemerlangan karya wartawan, pembangunan bakat baharu dan keprihatinan terhadap kebajikan wartawan. Sokongan berterusan melalui kerjasama serantau serta pembaharuan kepimpinan turut menjadi pemacu utama dalam memastikan profesion ini kekal relevan dan berintegriti.',
+  body: `
+    <div class="mm-editorial-head">
+      <div class="mm-editorial-kicker">Media Monitoring</div>
+      <h2 class="mm-editorial-title">Landskap Media dan Kewartawanan 2026: Cabaran Transformasi, Tadbir Urus dan Masa Depan Industri</h2>
+      <div class="mm-editorial-meta">
+        <span>By Haziq Khairul</span>
+        <span>20 Entries &middot; August &ndash; December 2026</span>
+      </div>
+    </div>
+
+    <div class="mm-editorial-list">
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 1.webp" alt="Kewartawanan Penerbangan Penting Bina Kepercayaan Awam dan Industri – MPI" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">01</span>
+          <h3 class="mm-entry-title">Kewartawanan Penerbangan Penting Bina Kepercayaan Awam dan Industri – MPI</h3>
+          <p class="mm-entry-desc">Presiden Institut Akhbar Malaysia (MPI), Datuk Yong Soo Heong, menegaskan bahawa pelaporan penerbangan yang tepat dan berfakta penting bagi mengekalkan keyakinan awam, khususnya dalam isu keselamatan dan kawal selia industri.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Astro Awani &middot; 30 September 2026</span>
+            <a class="mm-entry-link" href="https://www.astroawani.com/berita-malaysia/kewartawanan-penerbangan-main-peranan-penting-bina-kepercayaan-awam-industri-mpi" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 2.jpeg" alt="Kelab Media Putrajaya Lapor Polis dan MCMC Isu Gambar Wartawan Disunting Jadi Haiwan" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">02</span>
+          <h3 class="mm-entry-title">Kelab Media Putrajaya Lapor Polis dan MCMC Isu Gambar Wartawan Disunting Jadi Haiwan</h3>
+          <p class="mm-entry-desc">Kelab Media Putrajaya (KMP) membuat laporan polis dan aduan kepada MCMC berhubung tindakan sebuah akaun media sosial menyunting gambar petugas media menjadi haiwan, yang disifatkan sebagai penghinaan terhadap profesion kewartawanan.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Malaysia Gazette &middot; 2 Oktober 2026</span>
+            <a class="mm-entry-link" href="https://malaysiagazette.com/2026/10/02/gambar-media-disunting-jadi-haiwan-satu-penghinaan-kmp/" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 3.webp" alt="MRSM Bintang Media 2026 dedah pelajar kepada realiti dunia kewartawanan" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">03</span>
+          <h3 class="mm-entry-title">MRSM Bintang Media 2026 dedah pelajar kepada realiti dunia kewartawanan</h3>
+          <p class="mm-entry-desc">Program MRSM Bintang Media 2026 memberi pendedahan praktikal kepada pelajar mengenai penulisan berita, pengacaraan dan penyiaran menerusi bimbingan pengamal media profesional.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Harian Metro &middot; 13 Oktober 2026</span>
+            <a class="mm-entry-link" href="https://www.bharian.com.my/berita/nasional/2026/10/1668156/mrsm-bintang-media-2026-pendedahan-dunia-kewartawanan-buka-mata" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 4.jpg" alt="100 kakitangan dan wartawan Utusan Malaysia dan Kosmo berdepan pemberhentian" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">04</span>
+          <h3 class="mm-entry-title">100 kakitangan dan wartawan Utusan Malaysia dan Kosmo berdepan pemberhentian</h3>
+          <p class="mm-entry-desc">Kira-kira 100 petugas Media Mulia Sdn. Bhd., termasuk wartawan, dilaporkan bakal diberhentikan kerja susulan tekanan kewangan dan cabaran penstrukturan semula industri media cetak tempatan.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Malaysia Tribune &middot; 2 November 2026</span>
+            <a class="mm-entry-link" href="https://malaysiatribune.news/100-pekerja-wartawan-utusan-malaysia-kosmo-bakal-diberhentikan/" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 5.png" alt="Wartawan Astro Awani wakili suara Malaysia ke Persidangan Meja Bulat di China" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">05</span>
+          <h3 class="mm-entry-title">Wartawan Astro Awani wakili suara Malaysia ke Persidangan Meja Bulat di China</h3>
+          <p class="mm-entry-desc">Wartawan Astro Awani, Khalis Khadir, membawa suara Malaysia ke pentas antarabangsa menerusi penyertaannya dalam persidangan meja bulat di China bagi memperkukuh jaringan kerjasama media serantau serta pertukaran pandangan mengenai landskap kewartawanan global.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Astro Awani &middot; 10 November 2026</span>
+            <a class="mm-entry-link" href="https://www.astroawani.com/video/awani-745-vpmyuwxeg/wartawan-astro-awani-bawa-suara-malaysia-ke-meja-bulat" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 6.webp" alt="Bekas Timbalan Menteri Komunikasi dan Multimedia, Datuk Zahidi meninggal dunia" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">06</span>
+          <h3 class="mm-entry-title">Bekas Timbalan Menteri Komunikasi dan Multimedia, Datuk Zahidi meninggal dunia</h3>
+          <p class="mm-entry-desc">Mantan Timbalan Menteri Komunikasi dan Multimedia, Datuk Zahidi Zainul Abidin disahkan meninggal dunia. Pemergian beliau meninggalkan kesan kepada warga industri komunikasi dan penyiaran yang mengenang sumbangan Allahyarham dalam pembangunan dasar telekomunikasi dan media negara.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Astro Awani &middot; 13 November 2026</span>
+            <a class="mm-entry-link" href="https://www.astroawani.com/berita-malaysia/bekas-timbalan-menteri-komunikasi-dan-multimedia-zahidi-meninggal-dunia" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 7.webp" alt="Wartawan Astro Awani raih tiga anugerah kewartawanan MPRA" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">07</span>
+          <h3 class="mm-entry-title">Wartawan Astro Awani raih tiga anugerah kewartawanan MPRA</h3>
+          <p class="mm-entry-desc">Wartawan Astro Awani, Seth Akmal mengharumkan nama organisasi selepas merangkul tiga anugerah utama pada majlis Malaysian Public Relations Awards (MPRA), mengiktiraf kecemerlangan laporan lapangan serta liputan berita berimpak tinggi.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Astro Awani &middot; 28 November 2026</span>
+            <a class="mm-entry-link" href="https://www.astroawani.com/berita-malaysia/wartawan-astro-awanl-bawa-pulang-tiga-anugerah-mpra" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 8.avif" alt="Penjualan Data Peribadi Pengamal Media Buka Ruang Penipuan dan Ancaman Siber Bersasar" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">08</span>
+          <h3 class="mm-entry-title">Penjualan Data Peribadi Pengamal Media Buka Ruang Penipuan dan Ancaman Siber Bersasar</h3>
+          <p class="mm-entry-desc">Pakar kriminologi dan penganalisis keselamatan memberi amaran bahawa penjualan maklumat peribadi hampir 1,000 pengamal media serta KOL di media sosial mendedahkan mereka kepada risiko penyamaran identiti dan serangan siber bersasar (spear phishing).</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Free Malaysia Today &middot; 11 Disember 2026</span>
+            <a class="mm-entry-link" href="https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/11/jual-data-media-buka-ruang-penipuan-ancaman-siber-bersasar-kata-pakar" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/HK_MEDIA MONITORING 9.png" alt="Bernama Rangkul Empat Anugerah di Majlis Anugerah Media Mutiara 2026" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">09</span>
+          <h3 class="mm-entry-title">Bernama Rangkul Empat Anugerah di Majlis Anugerah Media Mutiara 2026</h3>
+          <p class="mm-entry-desc">Pertubuhan Berita Nasional Malaysia (BERNAMA) memenangi empat kategori pada Anugerah Media Mutiara 2026 anjuran Kerajaan Negeri Pulau Pinang dan Institut Akhbar Malaysia (MPI), termasuk anugerah Emas Laporan Berita Terbaik Bahasa Melayu menerusi karya Ketua Biro Pulau Pinang, R. Ratcharathan.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Bernama &middot; 11 Disember 2026</span>
+            <a class="mm-entry-link" href="https://www.bernama.com/bm/news.php?id=2646888" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 10.png" alt="Astro Berdepan Penyusutan Hasil Langganan dan Pengiklanan" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">10</span>
+          <h3 class="mm-entry-title">Astro Berdepan Penyusutan Hasil Langganan dan Pengiklanan</h3>
+          <p class="mm-entry-desc">Astro merekodkan hasil RM634 juta dan aliran tunai bebas RM113 juta bagi S2TK27 meskipun mencatatkan kerugian bersih (LATAMI) RM26 juta akibat kerugian tukaran asing tidak direalisasi. Prestasi kumpulan kekal kukuh hasil pertumbuhan 52% pelanggan berbayar sooka dan pelancaran Astro X3.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Astro Reports &middot; 4 Disember 2026</span>
+            <a class="mm-entry-link" href="https://corporate.astro.com.my/mediaroom-releases/astro-reports-second-quarter-fy27-results" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 11.webp" alt="Majlis Media Malaysia terima 14 aduan berkaitan media" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">11</span>
+          <h3 class="mm-entry-title">Majlis Media Malaysia terima 14 aduan berkaitan media</h3>
+          <p class="mm-entry-desc">Majlis Media Malaysia (MMM) menerima 14 aduan rasmi pada suku kedua 2026 merangkumi isu etika pelaporan kes bunuh diri, privasi, kenyataan tokoh dan penggunaan imej AI. Sebanyak 10 aduan berjaya diselesaikan menerusi libat urus editorial, manakala tiga lagi dirujuk ke Panel Aduan baharu.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Majlis Media Malaysia &middot; 5 Ogos 2026</span>
+            <a class="mm-entry-link" href="https://majlismedia.my/news/tiga-aduan-suku-kedua-dirujuk-kepada-panel-aduan-baharu-majlis-media-malaysia" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 12.webp" alt="MMM dan SUHAKAM Meterai MoU perkukuh hak asasi manusia dan etika media" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">12</span>
+          <h3 class="mm-entry-title">MMM dan SUHAKAM Meterai MoU perkukuh hak asasi manusia dan etika media</h3>
+          <p class="mm-entry-desc">Majlis Media Malaysia (MMM) dan Suruhanjaya Hak Asasi Manusia (SUHAKAM) memeterai Memorandum Persefahaman (MoU) rasmi pertama bagi memperkukuh perlindungan hak asasi manusia, kesaksamaan gender, keselamatan wartawan, serta amalan kewartawanan beretika melalui latihan kapasiti dan kajian Kod Tatakelakuan MMM.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Majlis Media Malaysia &middot; 11 Ogos 2026</span>
+            <a class="mm-entry-link" href="https://majlismedia.my/news/mmm-dan-suhakam-memeterai-kerjasama-dalam-bidang-bidang-hak-asasi-manusia-gender-dan-amalan-media" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 13.webp" alt="Media Prima catat keuntungan selepas cukai RM15.5 juta bagi tahun kewangan 2026" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">13</span>
+          <h3 class="mm-entry-title">Media Prima catat keuntungan selepas cukai RM15.5 juta bagi tahun kewangan 2026</h3>
+          <p class="mm-entry-desc">Kumpulan media bersepadu terbesar negara, Media Prima Berhad merekodkan keuntungan selepas cukai sebanyak RM15.5 juta dengan hasil berjumlah RM780.2 juta bagi TK2026, selain mengisytiharkan dividen tunai akhir 1.0 sen sesaham hasil pengurusan kos berdisiplin dan aliran pendapatan bukan pengiklanan.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Berita Harian &middot; 26 Ogos 2026</span>
+            <a class="mm-entry-link" href="https://www.bharian.com.my/bisnes/korporat/2026/08/1607016/media-prima-raih-untung-rm155-juta-pada-tahun-kewangan-2026?source=widget" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 14.webp" alt="MMM dan CMCF gesa pengamal media utamakan empati serta hormati privasi keluarga berduka" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">14</span>
+          <h3 class="mm-entry-title">MMM dan CMCF gesa pengamal media utamakan empati serta hormati privasi keluarga berduka</h3>
+          <p class="mm-entry-desc">Majlis Media Malaysia (MMM) bersama Forum Kandungan Komunikasi dan Multimedia Malaysia (CMCF) mengeluarkan kenyataan bersama yang menyeru organisasi media, pencipta kandungan dan orang ramai agar mengutamakan empati serta menghormati privasi keluarga yang berdepan kehilangan selaras dengan Kod Tatakelakuan MMM dan Kod CMCF.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Berita Harian &middot; 9 Oktober 2026</span>
+            <a class="mm-entry-link" href="https://www.bharian.com.my/berita/nasional/2026/10/1662363/utamakan-empati-hormati-privasi-keluarga-alami-kehilangan-mmm-cmcf" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 15.webp" alt="MMM gesa organisasi lindungi identiti kanak-kanak dalam pelaporan insiden" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">15</span>
+          <h3 class="mm-entry-title">MMM gesa organisasi lindungi identiti kanak-kanak dalam pelaporan insiden</h3>
+          <p class="mm-entry-desc">Majlis Media Malaysia (MMM) mengingatkan organisasi media agar melindungi identiti kanak-kanak di bawah umur 18 tahun yang terlibat dalam sebarang insiden selaras dengan Kod Tatalaku MMM, serta mengesahkan kesahihan bahan daripada media sosial sebelum menerbitkannya.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Sinar Harian &middot; 23 Oktober 2026</span>
+            <a class="mm-entry-link" href="https://www.sinarharian.com.my/article/801599/berita/semasa/mmm-gesa-media-lindungi-identiti-kanak-kanak" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 16.webp" alt="NPC anjur semula ‘Jom Jalan’ bagi salur dana kepada Tabung Kebajikan Wartawan" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">16</span>
+          <h3 class="mm-entry-title">NPC anjur semula ‘Jom Jalan’ bagi salur dana kepada Tabung Kebajikan Wartawan</h3>
+          <p class="mm-entry-desc">National Press Club of Malaysia (NPC) mengumumkan penganjuran edisi ketiga acara berjalan kaki Jom Jalan Bersama NPC 2026 dengan kerjasama Jabatan Perdana Menteri (Wilayah Persekutuan), DBKL, serta rakan korporat bagi menyalurkan hasil kutipan kepada Tabung Kebajikan Wartawan NPC.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Bernama &middot; 4 November 2026</span>
+            <a class="mm-entry-link" href="https://www.bharian.com.my/sukan/lain-lain/2026/11/1699753/npc-kembali-anjur-jom-jalan-salur-hasil-kutipan-kepada-wartawan" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 17.webp" alt="MPI perkenal lima kategori baharu bagi Hadiah Kewartawanan Malaysia (HKM) 2026" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">17</span>
+          <h3 class="mm-entry-title">MPI perkenal lima kategori baharu bagi Hadiah Kewartawanan Malaysia (HKM) 2026</h3>
+          <p class="mm-entry-desc">Malaysian Press Institute (MPI) memperkenalkan lima kategori baharu bagi HKM 2026 merangkumi Kewartawanan Mudah Alih (MoJo), Teknologi, Ekonomi, Sukan dan Hiburan, serta menjenamakan semula kategori multimedia kepada Kewartawanan Interaktif Digital Terbaik.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Life News Agency &middot; 4 Disember 2026</span>
+            <a class="mm-entry-link" href="https://lifenewsagency.com/mpi-introduces-five-new-categories-for-hadiah-kewartawanan-malaysia-2026/" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 18.avif" alt="Pangkalan Data 1,000 rakan media dan KOL Dijaja pada Harga RM500 di Media Sosial" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">18</span>
+          <h3 class="mm-entry-title">Pangkalan Data 1,000 rakan media dan KOL Dijaja pada Harga RM500 di Media Sosial</h3>
+          <p class="mm-entry-desc">Seorang individu dikesan menawarkan penjualan pangkalan data mengandungi 968 rekod maklumat peribadi pengamal media dan pemimpin pendapat utama (KOL) merangkumi nama, nombor telefon, e-mel, jawatan, serta organisasi pada harga RM500 di media sosial.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Free Malaysia Today &middot; 10 Disember 2026</span>
+            <a class="mm-entry-link" href="https://www.freemalaysiatoday.com/category/bahasa/tempatan/2026/12/10/data-pengamal-media-dijaja-rm500-untuk-hampir-1-000-rekod" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 19.png" alt="BERNAMA dan ANTARA perkukuh kerjasama strategik depani cabaran digital dan AI" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">19</span>
+          <h3 class="mm-entry-title">BERNAMA dan ANTARA perkukuh kerjasama strategik depani cabaran digital dan AI</h3>
+          <p class="mm-entry-desc">Ketua Pegawai Eksekutif Bernama, Datin Paduka Nur-ul Afida Kamaludin menegaskan kepentingan memperkukuh kerjasama strategik bersama Agensi Berita ANTARA melalui platform OANA dan UNA-OIC bagi mendepani cabaran teknologi digital dan kecerdasan buatan (AI).</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Bernama &middot; 13 Disember 2026</span>
+            <a class="mm-entry-link" href="https://www.bernama.com/bm/news.php?id=2647423" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="mm-entry">
+        <div class="mm-entry-img-wrap">
+          <img src="assets/MK_MEDIA MONITORING 20.webp" alt="Datuk Arul Rajoo dilantik Ketua Pegawai Eksekutif baharu BERNAMA" onerror="this.src='assets/dummy_photo.jpg';">
+        </div>
+        <div class="mm-entry-body">
+          <span class="mm-entry-index">20</span>
+          <h3 class="mm-entry-title">Datuk Arul Rajoo dilantik Ketua Pegawai Eksekutif baharu BERNAMA</h3>
+          <p class="mm-entry-desc">Ketua Pengarang BERNAMA, Datuk Arul Rajoo Durar Raj dilantik sebagai Ketua Pegawai Eksekutif baharu agensi menggantikan Datin Paduka Nur-ul Afida Kamaludin, manakala Harlina Samson dilantik sebagai Ketua Pengarang baharu bagi memperkukuh kredibiliti dan kemampanan agensi dalam era digital dan AI.</p>
+          <div class="mm-entry-footer">
+            <span class="mm-entry-date">Bernama &middot; 16 Disember 2026</span>
+            <a class="mm-entry-link" href="https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/datuk-arul-rajoo-dilantik-ketua-pegawai-eksekutif-baharu-bernama/" target="_blank" rel="noopener noreferrer">Baca Laporan ↗</a>
+          </div>
+        </div>
+      </article>
+  `
+},
+
   };
 
   window.openNewsPlusArticle = function(id) {
