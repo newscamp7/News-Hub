@@ -1564,7 +1564,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <article class="mm-entry">
         <div class="mm-entry-img-wrap">
-          <img src="assets/MK_MEDIA MONITORING 10.png" alt="Astro Berdepan Penyusutan Hasil Langganan dan Pengiklanan" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/HK_MEDIA MONITORING 10.webp" alt="Astro Berdepan Penyusutan Hasil Langganan dan Pengiklanan" onerror="this.src='assets/dummy_photo.jpg';">
         </div>
         <div class="mm-entry-body">
           <span class="mm-entry-index">10</span>
@@ -1579,7 +1579,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <article class="mm-entry">
         <div class="mm-entry-img-wrap">
-          <img src="assets/MK_MEDIA MONITORING 11.webp" alt="Majlis Media Malaysia terima 14 aduan berkaitan media" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/HK_MEDIA MONITORING 11.webp" alt="Majlis Media Malaysia terima 14 aduan berkaitan media" onerror="this.src='assets/dummy_photo.jpg';">
         </div>
         <div class="mm-entry-body">
           <span class="mm-entry-index">11</span>
@@ -1594,7 +1594,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       <article class="mm-entry">
         <div class="mm-entry-img-wrap">
-          <img src="assets/MK_MEDIA MONITORING 12.webp" alt="MMM dan SUHAKAM Meterai MoU perkukuh hak asasi manusia dan etika media" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/HK_MEDIA MONITORING 12.png" alt="MMM dan SUHAKAM Meterai MoU perkukuh hak asasi manusia dan etika media" onerror="this.src='assets/dummy_photo.jpg';">
         </div>
         <div class="mm-entry-body">
           <span class="mm-entry-index">12</span>
