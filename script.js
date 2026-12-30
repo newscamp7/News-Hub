@@ -1157,7 +1157,7 @@ document.addEventListener('DOMContentLoaded', () => {
         <div class="mm-editorial-list">
           <article class="mm-entry">
             <div class="mm-entry-img-wrap">
-              <img src="assets/QS_MEDIA MONITORING_01.png" alt="CPJ Announced International Press Freedom Award Recipients" onerror="this.src='assets/dummy_photo.jpg';">
+              <img src="assets/QS_MEDIA MONITORING_01.jpg" alt="CPJ Announced International Press Freedom Award Recipients" onerror="this.src='assets/dummy_photo.jpg';">
             </div>
             <div class="mm-entry-body">
               <span class="mm-entry-index">01</span>
@@ -1217,7 +1217,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
           <article class="mm-entry">
             <div class="mm-entry-img-wrap">
-              <img src="assets/QS_MEDIA MONITORING_05.png" alt="US Journalist Claims He Was Used as a Political Hostage" onerror="this.src='assets/dummy_photo.jpg';">
+              <img src="assets/QS_MEDIA MONITORING_05.jpg" alt="US Journalist Claims He Was Used as a Political Hostage" onerror="this.src='assets/dummy_photo.jpg';">
             </div>
             <div class="mm-entry-body">
               <span class="mm-entry-index">05</span>
