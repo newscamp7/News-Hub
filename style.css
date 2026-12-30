@@ -1617,3 +1617,12 @@ body {
   width: 100%;
   box-sizing: border-box;
 }
+
+/* Auto-crop photos inside articles to 16:9 */
+.article-reader-box figure img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}

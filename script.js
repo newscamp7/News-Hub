@@ -776,7 +776,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </ul>
 
         <figure style="margin: 2rem 0; text-align: center;">
-          <img src="assets/rapporteur_bm_sesi2.jpg" alt="Panel jemputan Aizuddin Saad dan Moderator Nur Amira Afrina" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <img src="assets/AA_AIZUDDIN_01.jpeg" alt="Panel jemputan Aizuddin Saad dan Moderator Nur Amira Afrina" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
           <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
             Panel jemputan, Aizuddin Saad (kanan) dan Moderator, Nur Amira Afrina Muhammad Hafizul Feisal (kiri) membincangkan penceritaan visual, susunan foto dan kewartawanan penyelesaian ketika sesi kedua e-Kolokium Kewartawanan ke-54.
           </figcaption>
@@ -949,6 +949,194 @@ document.addEventListener('DOMContentLoaded', () => {
         <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
           Kolokium Kewartawanan dalam talian ke-54 berakhir dengan ucapan penghargaan kepada moderator, Nur Amira Afrina dan tiga panel jemputan, diikuti sesi bergambar maya bersama penasihat program, Azlinawati Ngainon, ketua projek, Jasmyn Zamri, barisan panel dan peserta. Majlis ditutup oleh pengacara, Melissa Ibrahim.
         </p>
+      `
+    },
+    'newsplus-3': {
+      badge: 'RAPPORTEUR REPORT • FIRST SESSION',
+      headline: 'Solutions Journalism: Moving Beyond Problems to Evidence-Based Reporting',
+      meta: 'By Suraya Mohd Asri',
+      lead: 'The 54th Journalism e-Colloquium, held on 3rd November 2026, was organized by final-year Journalism students from the Faculty of Communication and Media Studies, Universiti Teknologi MARA (UiTM) Shah Alam. The colloquium explored the importance of solutions journalism and visual storytelling in the modern media landscape.',
+      body: `
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/SMA_RAPPORTEUR_01.png" alt="Moderator Nur Amira Afrina Muhammad Hafizul Feisal and Kyuwon Lee" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Moderator Nur Amira Afrina Muhammad Hafizul Feisal (top) and Kyuwon Lee (bottom) discuss news avoidance and its impact on audience engagement during the 54th Journalism e-Colloquium.
+          </figcaption>
+        </figure>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          The first session, titled “Beyond Bad News: Why Solutions Journalism Matters,” featured Kyuwon Lee, who shared insights into principles, ethical considerations, and challenges of implementing solutions journalism across different media environments.
+        </p>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          The session aimed to encourage journalism students to reconsider conventional reporting practices and understand how solutions journalism can contribute to more effective public-interest reporting. The objectives are:
+        </p>
+
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.5rem 1.5rem;">
+          <li><strong>Understanding the basic principles of solutions journalism:</strong> Explore how journalists can investigate responses to societal issues while maintaining factual and balanced reporting.</li>
+          <li><strong>Strengthening journalistic accountability and credibility:</strong> Recognise the importance of evidence verification, critical questioning and editorial independence when reporting potential solutions.</li>
+          <li><strong>Examining the application of solutions journalism in different media environments:</strong> Understand how journalists can adopt solutions journalism approaches when facing challenges such as limited access to information, insufficient data and institutional pressure.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Panel Profile</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Kyuwon Lee is the Training and Curriculum Manager at Solutions Journalism Network, an independent non-profit organization that advocates for solutions journalism in reporting societal issues. He leads the organization’s journalism training program and supports a global community of solutions journalism trainers and newsroom leaders.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          His previous projects include consulting, collaborative work, and speaking engagements for global media organizations such as the World Press Institute, Malaysian Press Institute, Radio Netherlands Worldwide Media, NewsLabTurkey, Earth Journalism Network, YTN News, and the United Nations Office for Disaster Risk Reduction.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          He received a Fulbright Graduate Study Award during his Master of Arts in Media, Culture and Communication at New York University. He is a recipient of the Journalism &amp; Innovation Publication Fund of the Korean Society for Journalism and Communication Studies.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Panel Discussion</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          The session highlighted the balance between positive findings and the challenges of limited proposed solutions. The discussion mainly focused on whether stories about successful efforts to address social issues could mislead audiences into believing the problem was already resolved.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Lee stressed that journalists must align the delicate art of visual storytelling with solutions journalism ethics and principles when reporting an issue. He warned against presenting overly positive narratives that could potentially create unrealistic expectations among the audience.
+        </p>
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “Journalists must include all limitations and caveats because no response is a universal silver bullet,” he said.
+        </blockquote>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          The discussion also emphasized that solutions journalism must remain factual and evidence-based. Journalists must provide sufficient evidence and context to help audiences understand the effectiveness of the initiative or solution and the challenges that are still unresolved.
+        </p>
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “Reporters must remain well-balanced, fact-based, and evidence-based across both text and visual media to ensure holistic reporting on both solutions and limitations,” he added.
+        </blockquote>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Another crucial consideration is including all perspectives in solutions-based reporting. Lee stated that journalists should seek opinions from individuals who question the effectiveness of a specific response or solution to ensure the reporting is independent and balanced with no bias.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Outcomes, Challenges and Strategic Considerations</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          The session noted several challenges regarding the implementation of solutions journalism, especially when journalists face emerging initiatives without sufficient evidence to establish their effectiveness in resolving the issue.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Lee acknowledged that reporting responses with limited data can be challenging. However, the information gap and lack of evidence do not necessarily mean that journalists should avoid or stop covering the ongoing developments.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Instead, Lee underscored the importance of adopting qualitative approaches, including interviews with the affected individuals, policy experts, and sceptics. The wide range of perspectives enables journalists to determine if the initiative is progressing in the right direction despite the unavailability of any measurable outcomes.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          The session explored the relationship between journalists and institutional officials, especially in environments where access to information is limited. Lee shared an example of the Cleveland Plain Dealer, which reported on lead poisoning issues using a solutions-based approach.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Rather than using direct confrontation to approach the issue, media organizations and newspapers should examine all responses to the lead poisoning problem. This action encourages a more cooperative relationship between journalists and city health department officials. This allows officials to be more receptive and open to sharing legitimate information that previously was hard to obtain.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          This example demonstrated how solutions journalism can create new opportunities for constructive engagements between journalists and official organizations without compromising the responsibilities of public interest issue reporting.
+        </p>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Critical Risks Identified</h3>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.5rem 1.5rem;">
+          <li><strong>Misleading Positive Narratives:</strong> Presenting news reports on successful initiatives without acknowledging the limitations can create the impression that the issue has already been resolved.</li>
+          <li><strong>Limited Evidence:</strong> Reporting emerging solutions without established data requires thorough evaluation through qualitative research, interviews and continued investigations.</li>
+          <li><strong>Public Relations and Advocacy:</strong> Journalists must differentiate independent reporting from promotional communications by examining various responses and critical perspectives to avoid compromising editorial independence.</li>
+          <li><strong>Information Barriers:</strong> Limited access to official data and evidence can complicate the implementation of solutions journalism, especially in restrictive media environments.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Synthesis and Strategic Imperatives</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          The overarching discussion established that solutions journalism should not be seen as an approach that ultimately replaces negative stories with positive news. Instead, it should extend the scope of journalism by investigating how people and organizations respond to social issues.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Lee’s insights emphasized the importance of maintaining balance between critical investigation and constructive reporting. Journalists must ensure that their stories provide the audience with a comprehensive understanding of the issue by including the solutions, evidence, and limitations.
+        </p>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.25rem 1.5rem;">
+          <li><strong>Strengthen Evidence-Based Reporting:</strong> Ensure that stories are supported with credible information while also acknowledging the limitations surrounding the solutions proposed.</li>
+          <li><strong>Preserve Editorial Independence:</strong> Include multiple responses and all perspectives to avoid the false impression of a successful initiative.</li>
+          <li><strong>Implement Qualitative Approaches:</strong> Interview affected individuals, policy experts and relevant stakeholders when official data is very limited.</li>
+          <li><strong>Encourage Constructive Engagement:</strong> Explore new opportunities to establish communication with institutional officials while preserving responsibility to investigate the story.</li>
+        </ul>
+      `
+    },
+    'newsplus-4': {
+      badge: 'RAPPORTEUR REPORT • THIRD SESSION',
+      headline: 'From Story to Experience: The Enduring Value of Photojournalism in Multimedia Journalism',
+      meta: 'By Suraya Mohd Asri',
+      lead: 'The 54th Journalism e-Colloquium held on 3rd November 2026 featured a session titled “From Story to Experience: Multimedia Journalism for Audience Engagement”, led by veteran photojournalist Shamshahrin Shamsudin. The session explored the responsibilities of photojournalists, the significance of visual storytelling, media ethics and the relevance of still photography in an increasingly digital media landscape.',
+      body: `
+        <figure style="margin: 2rem 0; text-align: center;">
+          <img src="assets/SMA_RAPPORTEUR_02.png" alt="Veteran photojournalist Shamshahrin Shamsudin and Moderator Nur Amira Afrina" style="width: 100%; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.08);" onerror="this.src='assets/dummy_photo.jpg';">
+          <figcaption style="font-size: 0.82rem; color: #64748b; margin-top: 0.75rem; text-align: center; font-style: italic;">
+            Veteran photojournalist Shamshahrin Shamsudin engaged in a discussion with Moderator, Nur Amira Afrina Muhammad Hafizul Feisal on multimedia journalism and audience engagement during the 54th Journalism e-Colloquium.
+          </figcaption>
+        </figure>
+
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          The session aimed to provide participants with a deeper understanding of the responsibilities, creative practices and ethical considerations involved in modern photojournalism. The core objectives of the session are:
+        </p>
+
+        <ul style="line-height: 1.8; color: #334155; margin: 1rem 0 1.5rem 1.5rem;">
+          <li><strong>Strengthening visual storytelling and photographic judgement:</strong> To develop participants’ understanding of photography composition, visual narratives and the ability to communicate a clear message through photographs.</li>
+          <li><strong>Emphasizing professional ethics and responsibilities:</strong> To highlight the importance of accuracy, fact-checking, privacy, cultural sensitivity and protection of subjects’ dignity in photojournalism.</li>
+          <li><strong>Recognizing the relevance of still photography in a digital era:</strong> To demonstrate how still images continue to influence public opinion, preserve historical moments and create a lasting impression amongst the audience despite the rise of digital content.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Panel Speaker Profile</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Shamshahrin Shamsudin was a photographer specializing in photojournalism in both local and international media landscapes. Having graduated with a Diploma in Photography from Institut Teknologi MARA (ITM) Shah Alam in 1994, he began his career as a staff photographer at <em>The Star</em> before contributing to Agence France-Presse (AFP) in 1999. He later worked with the European Pressphoto Agency (EPA) in Kuala Lumpur from 2004 to 2014.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          His work has been featured in established publications such as Life Magazine, Time, and Asiaweek. He was also called to be a panel member for esteemed events such as the Photography Accreditation for the Malaysian Creative Content Industry Guild (CCIG) and the Malaysian Qualifications Agency (MQA) under the Ministry of Education.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          His experiences provided him with a deep understanding of the photojournalist profession. Reflecting on his career as a photojournalist, over time he recognized that photojournalism involves more than capturing visually appealing images because photographers carry an important responsibility to document and communicate meaningful stories to the public.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Panel Discussion</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          One of the key discussions focused on the differences between producing photographs for local and international media organizations.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Shamshahrin explained that local media generally maintained closer connections with their local communities, allowing photographs to be presented with an understanding of the audience’s cultural and social context. However, international news agencies must consider a broader audience that may not be familiar with Malaysia’s local circumstances.
+        </p>
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “Therefore, the photographs require sufficient context to help international audiences understand the importance of the subject or event documented,” he said.
+        </blockquote>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          He also highlighted that deadlines, editing processes, and international time zones also influence photographic assignments.
+        </p>
+        <blockquote style="border-left: 4px solid var(--ci-burgundy, #79040A); padding-left: 1.25rem; margin: 1.75rem 0; font-style: italic; color: #1e293b; font-weight: 500;">
+          “While local publications require photographers to prioritize immediate deadlines, international clients may operate based on the different time zones and their current schedules,” he added.
+        </blockquote>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Shamshahrin stressed the important role of cultural representation in visual framing. He explained that international photographs may incorporate recognisable cultural elements, like a Malay woman wearing a headscarf to communicate Malaysia’s identity as a Muslim-majority country. However, photographers must remain aware of and able to navigate the country’s multicultural society or demographics.
+        </p>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Outcomes, Challenges and Strategic Considerations</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          Despite the rising popularity of short-form videos and interactive digital content, Shamshahrin believes that still photography continues to play an important role in journalism. He discussed how a single photograph can capture public attention, communicate complex emotions, and remain in the audience’s memory long after it was viewed.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          He shared examples of Steve McCurry’s portrait of the Afghan girl and the acclaimed photograph of Malaysian Prime Minister Anwar Ibrahim with a black eye in 1998, which became associated with Malaysia’s political reform movement at the time. The examples given demonstrated how still photographs carry a significant potential to be historical records which can also contribute to wider public understanding and conversation.
+        </p>
+        <p style="line-height: 1.8; color: #334155; margin-top: 1.25rem;">
+          Based on the ideas of famous art critic Susan Sontag, Shamshahrin highlighted the long-term emotional influence of photographs. Written narratives do provide background context and explanation, but still images can leave a lasting impression on the audience. This shows that emotional resonance and the ability to communicate an impactful story are key considerations in photojournalism.
+        </p>
+
+        <h3 style="color: #0f172a; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 1.1rem; margin: 1.5rem 0 0.5rem;">Critical Risks Identified</h3>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.5rem;">
+          The session also addressed the challenges related to professional ethics, maintaining privacy and photographers’ responsibility in the digital media environment.
+        </p>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.5rem 1.5rem;">
+          <li><strong>Declining ethical standards in content creation:</strong> Professional photojournalists are distinguished from content creators who only prioritise views, as they abide by the regulations, editorial standards, and fact-checking requirements associated with established media organizations.</li>
+          <li><strong>Misleading visual framing or caption:</strong> Photographs can create unintended assumptions if presented with insufficient context and the wrong caption, which can expose individuals to harm and potential defamation.</li>
+          <li><strong>Maintaining privacy and personal dignity:</strong> Photojournalists must consider the consequences before publishing sensitive images, especially when documenting vulnerable communities or individuals whose identities require protection.</li>
+          <li><strong>Overlooking the importance of visual narratives:</strong> A collection of images does not automatically constitute an effective photo essay. Images need to be organised and present a clear narrative for the audience to understand the context of the image.</li>
+        </ul>
+
+        <h2 style="color: var(--ci-burgundy, #79040A); font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; margin: 2rem 0 0.75rem;">Synthesis and Strategic Imperatives</h2>
+        <p style="line-height: 1.8; color: #334155; margin-top: 0.75rem;">
+          The session with Shamshahrin highlighted a few important considerations for the development of responsible, ethical and effective photojournalism practices in the media environment.
+        </p>
+        <ul style="line-height: 1.8; color: #334155; margin: 0.75rem 0 1.25rem 1.5rem;">
+          <li><strong>Encourage mentorship and professional development:</strong> Photography education should go beyond technical and practical training to establish more confidence, professional judgement in decision-making, and raise ethical awareness.</li>
+          <li><strong>Prioritise storytelling over technical perfection:</strong> Images must be able to communicate meaningful narratives and messages to help the audience understand the subject matter clearly.</li>
+          <li><strong>Preserve the relevance of still photography:</strong> Still images remain valuable tools to document historical moments and build an emotional connection with the audience.</li>
+        </ul>
       `
     }
   };
